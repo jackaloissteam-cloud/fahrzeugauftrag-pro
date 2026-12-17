@@ -15,7 +15,7 @@ function Home() {
     <main className="min-h-dvh bg-[#f5f2ec] px-5 py-10 text-[#252b31] sm:px-8 sm:py-16">
       <div className="mx-auto max-w-5xl">
         <header className="flex items-center justify-between border-b border-[#d8d4cc] pb-5">
-          <a href="/auftrag/" className="flex items-center gap-3 font-semibold tracking-tight">
+          <a href="/auftrag" className="flex items-center gap-3 font-semibold tracking-tight">
             <span className="grid h-10 w-10 place-items-center rounded-xl bg-[#f07832] text-[#20262c]">FA</span>
             <span>Fahrzeugauftrag <span className="font-normal text-[#73777b]">Pro</span></span>
           </a>
@@ -26,7 +26,7 @@ function Home() {
             <p className="mb-5 text-xs font-bold uppercase tracking-[.2em] text-[#d45d20]">Mobile Auftragserfassung</p>
             <h1 className="max-w-xl text-4xl font-semibold leading-[1.08] tracking-tight sm:text-6xl">Alles zum Auftrag. Direkt am Fahrzeug.</h1>
             <p className="mt-6 max-w-lg text-lg leading-8 text-[#646a6f]">Erfasse Kundendaten, Fahrzeugzustand und Schäden vor Ort. Ergänze Fotos und Unterschriften – und teile den fertigen Auftrag, ohne eine App installieren zu müssen.</p>
-            <a href="/auftrag/" className="mt-9 inline-flex min-h-14 items-center gap-3 rounded-xl bg-[#f07832] px-6 font-semibold text-[#20262c] shadow-sm transition hover:-translate-y-0.5 hover:bg-[#e66c27]">Auftrag starten <span aria-hidden="true">→</span></a>
+            <a href="/auftrag" className="mt-9 inline-flex min-h-14 items-center gap-3 rounded-xl bg-[#f07832] px-6 font-semibold text-[#20262c] shadow-sm transition hover:-translate-y-0.5 hover:bg-[#e66c27]">Auftrag starten <span aria-hidden="true">→</span></a>
             <p className="mt-4 text-sm text-[#73777b]">Die eigenständige Datei liegt unter <code className="rounded bg-[#e8e4dc] px-1.5 py-1">/auftrag/index.html</code>.</p>
           </div>
           <div className="rounded-[2rem] bg-[#252b31] p-5 text-[#f5f2ec] shadow-xl sm:p-8">
